@@ -1,0 +1,5 @@
+{
+  "name": "Fairytale Script to Prompts",
+  "description": "A strict rule-based tool that converts Urdu fairytale scripts into consistent, premium image prompts.",
+  "requestFramePermissions": []
+}
